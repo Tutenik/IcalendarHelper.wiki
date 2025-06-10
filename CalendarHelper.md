@@ -17,11 +17,11 @@ Zpracuje vstup od uživatele a volá příslušné akce podle výběru z nabídk
 `static DateTime GetDateFromUser(string input)`
 Interaktivní metoda, která zpracuje vstup uživatele a převede jej na instanci DateTime.
 
-### Parametry:
+* ### Parametry:
 
 `input`: Počáteční textový vstup s datem.
 
-### Návratová hodnota:
+* ### Návratová hodnota:
 
 `DateTime`: Validní datum, případně s časem, pokud byl zvolen.
 
