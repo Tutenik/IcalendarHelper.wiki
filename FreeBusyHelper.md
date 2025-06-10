@@ -11,7 +11,7 @@ Poskytuje pomocné metody pro práci s komponentami typu FreeBusy v kalendáři 
 Vytvoří novou komponentu typu FreeBusy na základě vstupu uživatele. Uživateli se zobrazí výzva k zadání e-mailu organizátora a časového rozmezí (od - do).
 
 ### Návratová hodnota:
-`FreeBusy `— nová instance komponenty s nastaveným UID, časovým razítkem, organizátorem, začátkem a koncem.
+`FreeBusy` — nová instance komponenty s nastaveným UID, časovým razítkem, organizátorem, začátkem a koncem.
 
 ## `public static void Show()`
 
