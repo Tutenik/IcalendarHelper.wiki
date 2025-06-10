@@ -1,1 +1,1 @@
-Welcome to the IcalendarHelper wiki!
+Technická dokumentace
