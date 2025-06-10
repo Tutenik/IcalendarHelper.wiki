@@ -8,8 +8,6 @@ Slouží jako konzolové rozhraní pro práci s kalendářem typu Ical.Net.Calen
 
 _calendar: Kalendářová instance (Ical.Net.Calendar), která bude spravována.
 
-## Veřejné metody
-
 void WriteMenu()
 Vypíše hlavní nabídku do konzole.
 
@@ -19,29 +17,29 @@ Zpracuje vstup od uživatele a volá příslušné akce podle výběru z nabídk
 static DateTime GetDateFromUser(string input)
 Interaktivní metoda, která zpracuje vstup uživatele a převede jej na instanci DateTime.
 
-### ## Parametry:
+Parametry:
 
 input: Počáteční textový vstup s datem.
 
-### Návratová hodnota:
+Návratová hodnota:
 
 DateTime: Validní datum, případně s časem, pokud byl zvolen.
 
 static TimeSpan GetTimeFromUser()
 Vyžádá si od uživatele časový údaj ve formátu hh:mm.
 
-### Návratová hodnota:
+Návratová hodnota:
 
 TimeSpan: Časová hodnota zadaná uživatelem.
 
 static bool AreYouSure(string question)
 Zobrazí potvrzovací dotaz v konzoli a očekává odpověď Y/N.
 
-### Parametry:
+Parametry:
 
 question: Text otázky pro potvrzení.
 
-### Návratová hodnota:
+Návratová hodnota:
 
 true, pokud uživatel potvrdí; jinak false.
 
