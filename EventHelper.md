@@ -22,7 +22,7 @@ Interaktivně vytvoří novou událost. Uživatel zadává informace o názvu, p
 ### Návratová hodnota:
 `CalendarEvent` — instance nově vytvořené události připravená pro přidání do kalendáře.
 
-## `public static Show()`
+## `public static void Show(Ical.Net.Calendar calendar)`
 
 ### Parametry:
 `Ical.Net.Calendar calendar` — kalendář, jehož události se mají zobrazit.
@@ -30,7 +30,7 @@ Interaktivně vytvoří novou událost. Uživatel zadává informace o názvu, p
 ### Popis:
 Zobrazí v konzoli všechny události v kalendáři včetně jejich základních vlastností, jako je název, popis, lokace, začátek, konec, délka, datum vytvoření, poslední úprava, stav a počet úprav.
 
-## `public static Remove()`
+## `public static void Remove(Ical.Net.Calendar calendar)`
 
 ### Parametry:
 `Ical.Net.Calendar calendar` — kalendář, ze kterého se mají události odstranit.
