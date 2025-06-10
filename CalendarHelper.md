@@ -4,14 +4,16 @@ Slouží jako konzolové rozhraní pro práci s kalendářem typu Ical.Net.Calen
 
 `internal class CalendarHelper`
 
-## Parametry:
+### Parametry:
 
 `_calendar`: Kalendářová instance (Ical.Net.Calendar), která bude spravována.
 
-`void WriteMenu()`
+# Veřejné metody
+
+## `void WriteMenu()`
 Vypíše hlavní nabídku do konzole.
 
-`void Input()`
+## `void Input()`
 Zpracuje vstup od uživatele a volá příslušné akce podle výběru z nabídky.
 
 ## `static DateTime GetDateFromUser(string input)`
